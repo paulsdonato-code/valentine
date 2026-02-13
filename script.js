@@ -54,8 +54,8 @@
 })();
 */
 const messages = [
-    "Are you sure?",
-    "Really sure??",
+    "Are you sure? 🫣",
+    "Like... absolutely sure??",
     "Are you positive?",
     "Pookie please...",
     "Just think about it!",
