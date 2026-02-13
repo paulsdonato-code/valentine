@@ -56,13 +56,18 @@
 const messages = [
     "Are you sure? 🫣",
     "Like... absolutely sure??",
-    "Are you positive?",
-    "Pookie please...",
-    "Just think about it!",
-    "If you say no, I will be really sad...",
-    "I will be very sad...",
-    "I will be very very very sad...",
-    "Ok fine, I will stop asking...",
+    "That doesn't sound right",
+    "Hmm... suspicious choice",
+    "I'll pretend I didn't see that",
+    "Try that again ☺️",
+    "You hovered over Yes... I saw it",
+    "Be honest now",
+    "This is your final answer?",
+    "Okay but imagine saying yes...",
+    "Plot twist?",
+    "Confidence check failed",
+    "One more chance 🫶",
+    "Green looks good on you 😉", 
     "Just kidding, say yes please! ❤️"
 ];
 
